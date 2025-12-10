@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "750704507408",
+    "project_id": "midtem-cb170",
+    "storage_bucket": "midtem-cb170.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:750704507408:android:d869859df15ff3899a6895",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4_q5NiVZU971k-q0zMQSMMt9H3JDHOIQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
