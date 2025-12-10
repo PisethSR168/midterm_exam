@@ -1,17 +1,56 @@
-# flutter_application_1
+# flutter_application_1 - Midterm Exam Project
 
-A new Flutter project.
+## 📱 Project Overview
+A Flutter application for midterm exam demonstration showcasing various UI components and state management techniques.
 
-## Getting Started
+## 🚀 Installation & Configuration
 
-This project is a starting point for a Flutter application.
+### Prerequisites
+Before you begin, ensure you have the following installed:
+- **Flutter SDK** (version 3.0.0 or higher)
+- **Dart SDK** (version 2.17.0 or higher)
+- **Android Studio** (with Android SDK) or **Xcode** (for iOS development)
+- **Visual Studio Code** or **Android Studio** (recommended IDEs)
 
-A few resources to get you started if this is your first Flutter project:
+### Step-by-Step Setup
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+1. **Clone and Navigate to Project**
+```bash
+git clone <repository-url>
+cd flutter_application_1
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-# midterm_exam
+2. **Install Dependencies**
+```bash
+flutter pub get
+```
+
+3. **Check Environment Setup**
+```bash
+flutter doctor
+```
+*Ensure all checks pass before proceeding*
+
+4. **Run the Application**
+```bash
+# For Android
+flutter run
+
+# For iOS (Mac only)
+flutter run -d ios
+
+# For web
+flutter run -d chrome
+```
+
+## 🛠 Project Structure
+```
+flutter_application_1/
+├── lib/
+│   ├── main.dart                 # Application entry point
+│   ├── screens/                  # All screen widgets
+│   │   ├── home_screen.dart
+│   │   ├── profile_screen.dart
+│   │   └── settings_screen.dart
+│   ├── widgets/                  # Reusable UI components
+│
